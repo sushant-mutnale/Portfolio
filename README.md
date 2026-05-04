@@ -1,65 +1,50 @@
-# My Portfolio Website - Overview 🚀
+# Sushant Mutnale - Portfolio Website 🚀
 
-This repository contains the open-source version of my personal portfolio website.  
-Feel free to explore the code and use it for learning and inspiration.
-
----
-
-## ⚠️ Usage Notice
-
-This project is shared for learning purposes only.
-
-Please do NOT:
-- Clone or replicate the full website or design
-- Repost it with minor content changes
-- Use this project for commercial/client work
-- Create tutorials or content using this exact project
-
-If you use parts of the code, you must provide proper credit linking back to the original repository.
-
-Build your own version — don’t just copy.
-
-— Moncy Yohannan
-
----
-
-## 🛠️ Instructions
-
-I have modified the GSAP Club plugins using trial versions.  
-⚠️ Note: Trial plugins cannot be used for production or hosting.
-
-For official GSAP Club plugins, refer here:  
-https://gsap.com/docs/v3/Installation/
-
----
+Welcome to the repository for my personal portfolio website! This project showcases my skills, experience, and projects as a Software Engineer and AI/ML Engineer.
 
 ## ⚙️ Tech Stack
 
-React • TypeScript • GSAP • Three.js • WebGL • HTML • CSS • JavaScript
+This portfolio is built using modern web technologies to ensure high performance and rich, interactive 3D experiences:
+
+- **Frontend Framework:** React, TypeScript, Vite
+- **3D & Animations:** Three.js, React Three Fiber, Rapier Physics, GSAP
+- **Styling:** Vanilla CSS 
+
+## 🌟 Features
+
+- **Interactive 3D Landing Page:** A dynamic hero section featuring smooth GSAP text animations and 3D floating character elements.
+- **Physics-Based Tech Stack:** A fully interactive "ball pit" showcasing my core skills (Python, MongoDB, Git, FastAPI, C++, TensorFlow, etc.) mapped dynamically to 3D spheres using Rapier physics.
+- **Projects Showcase:** Highlights of my recent work including AI Content Automation Systems, Discord Bots, and Smart Attendance Systems.
+- **Responsive Design:** Fully optimized for seamless viewing across desktop, tablet, and mobile devices.
+
+## 🚀 Running Locally
+
+If you'd like to run this project locally on your machine:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sushant-mutnale/Portfolio.git
+   ```
+2. Navigate into the directory:
+   ```bash
+   cd Portfolio
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## 📬 Contact
+
+Feel free to reach out to me!
+- **LinkedIn:** [sushant-mutnale](https://www.linkedin.com/in/sushant-mutnale/)
+- **GitHub:** [sushant-mutnale](https://github.com/sushant-mutnale)
+- **LeetCode:** [SUSH-512](https://leetcode.com/SUSH-512/)
+- **Codeforces:** [sbmutnale512](https://codeforces.com/profile/sbmutnale512)
 
 ---
-
-## 🎨 Assets Usage
-
-Some 3D assets included in this repository are free to use for learning purposes.
-
-However:
-
-- The original 3D avatar used on my live portfolio is NOT included in this repository
-- That avatar is a custom asset created over ~1 month
-- It is not open source and not available for reuse
-
-Any usage, extraction, or redistribution of that avatar from my live website is strictly prohibited.
-
----
-
-![Protfolio-Preview](https://github.com/user-attachments/assets/3c4557e7-6392-4928-b8a9-7b2476ef4edd)
-
----
-
-## 📄 License
-
-This project is licensed under the Personal Portfolio License (PPL) v1.0.
-
-See the LICENSE file for full details
-
+*Built by Sushant Mutnale*
