@@ -2,7 +2,7 @@ import * as THREE from "three";
 import { useRef, useMemo, useState, useEffect } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Environment } from "@react-three/drei";
-import { EffectComposer, N8AO } from "@react-three/postprocessing";
+
 import {
   BallCollider,
   Physics,
@@ -13,14 +13,30 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
-  "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
+  "/images/RestAPI.png",
+  "/images/microservises.jpeg",
+  "/images/lld.jpeg",
+  "/images/jwt.png",
+  "/images/Javascript.png",
+  "/images/java.png",
+  "/images/Docker.png",
+  "/images/AI.jpeg",
+  "/images/backend.png",
   "/images/mongo.webp",
   "/images/mysql.webp",
-  "/images/typescript.webp",
-  "/images/javascript.webp",
+  "/images/Apache-Kafka.png",
+  "/images/GitHub.png",
+  "/images/Linux.png",
+  "/images/python_logo.png",
+  "/images/Apache-Airflow.png",
+  "/images/C++.png",
+  "/images/FastAPI.png",
+  "/images/Git.png",
+  "/images/GitHub-Actions.png",
+  "/images/NumPy.png",
+  "/images/OpenCV.png",
+  "/images/Redis.png",
+  "/images/TensorFlow.png",
 ];
 const textures = imageUrls.map((url) => textureLoader.load(url));
 
@@ -128,27 +144,20 @@ const TechStack = () => {
   const [isActive, setIsActive] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollY = window.scrollY || document.documentElement.scrollTop;
-      const threshold = document
-        .getElementById("work")!
-        .getBoundingClientRect().top;
-      setIsActive(scrollY > threshold);
-    };
-    document.querySelectorAll(".header a").forEach((elem) => {
-      const element = elem as HTMLAnchorElement;
-      element.addEventListener("click", () => {
-        const interval = setInterval(() => {
-          handleScroll();
-        }, 10);
-        setTimeout(() => {
-          clearInterval(interval);
-        }, 1000);
-      });
-    });
-    window.addEventListener("scroll", handleScroll);
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsActive(true);
+        }
+      },
+      { threshold: 0.2 }
+    );
+    const element = document.querySelector(".techstack");
+    if (element) {
+      observer.observe(element);
+    }
     return () => {
-      window.removeEventListener("scroll", handleScroll);
+      if (element) observer.unobserve(element);
     };
   }, []);
   const materials = useMemo(() => {
@@ -168,11 +177,11 @@ const TechStack = () => {
 
   return (
     <div className="techstack">
-      <h2> My Techstack</h2>
+      <h2> My Skills</h2>
 
       <Canvas
         shadows
-        gl={{ alpha: true, stencil: false, depth: false, antialias: false }}
+        gl={{ alpha: true, antialias: false }}
         camera={{ position: [0, 0, 20], fov: 32.5, near: 1, far: 100 }}
         onCreated={(state) => (state.gl.toneMappingExposure = 1.5)}
         className="tech-canvas"
@@ -203,9 +212,7 @@ const TechStack = () => {
           environmentIntensity={0.5}
           environmentRotation={[0, 4, 2]}
         />
-        <EffectComposer enableNormalPass={false}>
-          <N8AO color="#0f002c" aoRadius={2} intensity={1.15} />
-        </EffectComposer>
+
       </Canvas>
     </div>
   );

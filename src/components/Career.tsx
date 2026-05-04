@@ -15,43 +15,42 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Data Science Intern</h4>
+                <h5>IdeaFloats Technologies</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>Jun – Oct 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Built intelligent matching pipelines using FAISS + Redis, reducing
+              search latency from 3.5 s to 1.2 s. Dockerized the backend on AWS
+              serving 100+ users.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Head of Training & Placement</h4>
+                <h5>SGMCOE, Shivaji University</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024 – 2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Led the Training and Placement Office for one year — coordinating
+              drives, workshops, and industry partnerships for the department.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.Tech Computer Science</h4>
+                <h5>SGMCOE, Shivaji University</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>2022 – 2026</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Pursuing B.Tech in Computer Science with a CGPA of 8.20. Two-time
+              hackathon winner. 600+ LeetCode problems solved, 5-Star CodeChef,
+              Expert on Codeforces.
             </p>
           </div>
         </div>

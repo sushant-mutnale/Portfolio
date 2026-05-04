@@ -1,4 +1,4 @@
-import { SplitText } from "gsap-trial/SplitText";
+import { SplitText } from "gsap/SplitText";
 import gsap from "gsap";
 import { smoother } from "../Navbar";
 
@@ -75,6 +75,9 @@ export function initialFX() {
   var landingText3 = new SplitText(".landing-h2-info-1", TextProps);
   var landingText4 = new SplitText(".landing-h2-1", TextProps);
   var landingText5 = new SplitText(".landing-h2-2", TextProps);
+
+  gsap.set([".landing-h2-info-1", ".landing-h2-2"], { visibility: "visible" });
+  gsap.set([landingText3.chars, landingText5.chars], { opacity: 0, y: 80 });
 
   LoopText(landingText2, landingText3);
   LoopText(landingText4, landingText5);
